@@ -1,0 +1,59 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "students-block/students-display",
+    "title": "Students Display",
+    "category": "widgets",
+    "icon": "admin-users",
+    "description": "Display student information with filtering and pagination options.",
+    "textdomain": "students-block",
+    "attributes": {
+        "studentsToShow": {
+            "type": "number",
+            "default": 10
+        },
+        "statusFilter": {
+            "type": "string",
+            "default": ""
+        },
+        "studentsPerPage": {
+            "type": "number",
+            "default": 5
+        },
+        "sortBy": {
+            "type": "string",
+            "default": "last_name"
+        },
+        "showEnrollment": {
+            "type": "boolean",
+            "default": true
+        },
+        "showGrades": {
+            "type": "boolean",
+            "default": true
+        },
+        "showSingleStudent": {
+            "type": "boolean",
+            "default": false
+        },
+        "specificStudentId": {
+            "type": "string",
+            "default": ""
+        },
+        "showPagination": {
+            "type": "boolean",
+            "default": true
+        },
+        "showSearch": {
+            "type": "boolean",
+            "default": true
+        }
+    },
+    "supports": {
+        "html": false,
+        "align": ["wide", "full"]
+    },
+    "editorScript": "file:./index.js",
+    "editorStyle": "file:./editor.css",
+    "style": "file:./style.css"
+}
